@@ -1,4 +1,4 @@
+
 # ED_25_26
 Pruebas Git en Entornos de Desarrollo
-Este es el primer archivo para pruebas GIT creado el 30/10/2025
-hola bro
+Actualizacion fork Miguel el 20/11/25
